@@ -90,8 +90,7 @@ const FL=[
 ['Ice Chilling',['아이스 칠링','アイスチリング','Ice Chilling'],['페퍼민트 외 (시즌별 변경)','Peppermint and more (changes by season)','ペパーミントほか（季節で変更）','胡椒薄荷等（随季节变化）'],'Watery,Cool,Strong'],
 ['Choco Vanilla Ice Cream',['초코 바닐라 아이스크림','チョコバニラアイス','巧克力香草冰淇淋'],['초콜릿 · 바닐라 외','Chocolate · Vanilla and more','チョコレート · バニラほか','巧克力 · 香草等'],'Creamy,Heavy,Sweet'],
 ['Lemon Sherbet',['레몬 샤베트','レモンシャーベット','柠檬雪葩'],['레몬 · 홈메이드 파이','Lemon · Homemade pie','レモン · ホームメイドパイ','柠檬 · 自制派'],'Strong,Sweet,Fresh'],
-['Jack Pineapple',['잭 파인애플','ジャックパイナップル','杰克菠萝'],['파인애플 · 바나나 · 오렌지 · 레몬그라스 · 바닐라','Pineapple · Banana · Orange · Lemongrass · Vanilla','パイナップル · バナナ · オレンジ · レモングラス · バニラ','菠萝 · 香蕉 · 橙子 · 香茅 · 香草'],'Creamy,Aromatic,Subtle'],
-['Tropical Chilling',['트로피컬 칠링','トロピカルチリング','热带 Chilling'],['블루베리 외','Blueberry and more','ブルーベリーほか','蓝莓等'],'Minty,Soft,Bright']];
+['Jack Pineapple',['잭 파인애플','ジャックパイナップル','杰克菠萝'],['파인애플 · 바나나 · 오렌지 · 레몬그라스 · 바닐라','Pineapple · Banana · Orange · Lemongrass · Vanilla','パイナップル · バナナ · オレンジ · レモングラス · バニラ','菠萝 · 香蕉 · 橙子 · 香茅 · 香草'],'Creamy,Aromatic,Subtle']];
 const loc=f=>L===1?f[0]:f[1][[0,0,1,2][L]];
 const flav=f=>`<li><b>${loc(f)}${f[4]?' <em>NEW</em>':''}</b>${L!==1&&loc(f)!==f[0]?`<small>${f[0]}</small>`:''}${f[2][L]?`<small class="ing">${f[2][L]}</small>`:''}${f[3]?`<small>${f[3].split(',').map(t=>TAG[t][L]).join(', ')}</small>`:''}</li>`;
 const MENU=[
