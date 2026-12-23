@@ -71,9 +71,7 @@ const FL=[
 ['Acacia',['아카시아','アカシア','洋槐花'],['아카시아','Acacia','アカシア','洋槐花'],'Fresh,Floral,Clean',1],
 ['Forest',['포레스트','フォレスト','森林'],['장미 꽃잎 · 열대과일','Rose petals · Tropical fruits','バラの花びら · トロピカルフルーツ','玫瑰花瓣 · 热带水果'],'Fresh,Clean,Sweet less'],
 ['Peach Cola',['피치 콜라','ピーチコーラ','蜜桃可乐'],['콜라 · 복숭아','Cola · Peach','コーラ · 桃','可乐 · 蜜桃'],'Light,Soft,Juicy,Sweet less',1],
-['Honey Mango',['허니 망고','ハニーマンゴー','蜂蜜芒果'],['꿀 · 망고','Honey · Mango','はちみつ · マンゴー','蜂蜜 · 芒果'],'Rich,Heavy,Sweet'],
 ['Water Punch',['워터 펀치','ウォーターパンチ','西瓜潘趣'],['수박 · 레몬','Watermelon · Lemon','スイカ · レモン','西瓜 · 柠檬'],'Strong,Citrus,Sweet less,Minty'],
-['Peach Mango',['피치 망고','ピーチマンゴー','蜜桃芒果'],['','','',''],''],
 ['Malibu Tango',['말리부 탱고','マリブタンゴ','马利宝探戈'],['망고 · 코코넛','Mango · Coconut','マンゴー · ココナッツ','芒果 · 椰子'],'Creamy,Heavy,Sweet'],
 ['Summer Pineapple',['썸머 파인애플','サマーパイナップル','夏日菠萝'],['파인애플 외','Pineapple and more','パイナップルほか','菠萝等'],'Minty,Strong,Fresh'],
 ['Perfect Papaya',['퍼펙트 파파야','パーフェクトパパイヤ','完美木瓜'],['파파야 · 파인애플','Papaya · Pineapple','パパイヤ · パイナップル','木瓜 · 菠萝'],'Fresh,Strong,Minty'],
@@ -85,13 +83,8 @@ const FL=[
 ['Kiwi Smoothie',['키위 스무디','キウイスムージー','猕猴桃思慕雪'],['키위 · 수박 · 딸기','Kiwi · Watermelon · Strawberry','キウイ · スイカ · いちご','猕猴桃 · 西瓜 · 草莓'],'Creamy,Fresh,Juicy,Soft'],
 ['Banana Pie',['바나나 파이','バナナパイ','香蕉派'],['바나나 · 레몬','Banana · Lemon','バナナ · レモン','香蕉 · 柠檬'],'Creamy,Heavy,Sweet'],
 ['Chilling Slush',['칠링 슬러쉬','チリングスラッシュ','Chilling 冰沙'],['포도 · 여러 가지 베리','Grape · Mixed berries','ぶどう · いろいろなベリー','葡萄 · 多种莓果'],'Light,Minty,Sweet less'],
-['Chilling Peach',['칠링 피치','チリングピーチ','Chilling 蜜桃'],['복숭아 · 레몬 · 오렌지 외','Peach · Lemon · Orange and more','桃 · レモン · オレンジほか','蜜桃 · 柠檬 · 橙子等'],'Fresh,Minty,Sweet'],
-["Valentine's Chocolate",['발렌타인 초콜렛','バレンタインチョコレート','情人节巧克力'],['초콜릿 · 블루베리','Chocolate · Blueberry','チョコレート · ブルーベリー','巧克力 · 蓝莓'],'Creamy,Sweet'],
 ['Grapefruit Honey Black Tea',['자허블','グレープフルーツハニーブラックティー','西柚蜂蜜红茶'],['자몽 · 꿀 · 허브','Grapefruit · Honey · Herb','グレープフルーツ · はちみつ · ハーブ','西柚 · 蜂蜜 · 草本'],'Minty,Fresh,Citrus,Soft'],
 ['Iced Cola',['아이스 콜라','アイスコーラ','冰可乐'],['콜라 · 레몬','Cola · Lemon','コーラ · レモン','可乐 · 柠檬'],'Minty,Smoky,Juicy,Fresh'],
-['Ice Chilling',['아이스 칠링','アイスチリング','Ice Chilling'],['페퍼민트 외 (시즌별 변경)','Peppermint and more (changes by season)','ペパーミントほか（季節で変更）','胡椒薄荷等（随季节变化）'],'Watery,Cool,Strong'],
-['Choco Vanilla Ice Cream',['초코 바닐라 아이스크림','チョコバニラアイス','巧克力香草冰淇淋'],['초콜릿 · 바닐라 외','Chocolate · Vanilla and more','チョコレート · バニラほか','巧克力 · 香草等'],'Creamy,Heavy,Sweet'],
-['Lemon Sherbet',['레몬 샤베트','レモンシャーベット','柠檬雪葩'],['레몬 · 홈메이드 파이','Lemon · Homemade pie','レモン · ホームメイドパイ','柠檬 · 自制派'],'Strong,Sweet,Fresh'],
 ['Jack Pineapple',['잭 파인애플','ジャックパイナップル','杰克菠萝'],['파인애플 · 바나나 · 오렌지 · 레몬그라스 · 바닐라','Pineapple · Banana · Orange · Lemongrass · Vanilla','パイナップル · バナナ · オレンジ · レモングラス · バニラ','菠萝 · 香蕉 · 橙子 · 香茅 · 香草'],'Creamy,Aromatic,Subtle']];
 const loc=f=>L===1?f[0]:f[1][[0,0,1,2][L]];
 const flav=f=>`<li><b>${loc(f)}${f[4]?' <em>NEW</em>':''}</b>${L!==1&&loc(f)!==f[0]?`<small>${f[0]}</small>`:''}${f[2][L]?`<small class="ing">${f[2][L]}</small>`:''}${f[3]?`<small>${f[3].split(',').map(t=>TAG[t][L]).join(', ')}</small>`:''}</li>`;
